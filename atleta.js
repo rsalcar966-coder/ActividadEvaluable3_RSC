@@ -1,6 +1,6 @@
-class Atleta{
+class Atleta {
 
-    constructor(nombre, apellidos, categoria, edad, especialidad, dorsal, mejor_marca){
+    constructor(nombre, apellidos, categoria, edad, especialidad, dorsal, mejor_marca) {
         this.nombre = nombre;
         this.apellidos = apellidos;
         this.categoria = categoria;
