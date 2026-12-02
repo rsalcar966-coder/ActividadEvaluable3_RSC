@@ -92,7 +92,7 @@ function dar_de_baja(atletas){
 }
 
 function ordenar(criterio, atletas){
-    const AtletasOrdenados = [...atletas].sort((c1, c2) => c1[criterio].localeCompare(c2[criterio]));
+    const AtletasOrdenados = [...atletas].sort((c1, c2) => c1[criterio].localeCompare(c2[criterio])); //Octavio he utilizado el ... para no modificar el array original
     imprimir_tabla(AtletasOrdenados);
 }
 
